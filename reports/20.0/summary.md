@@ -1,6 +1,6 @@
 # OCA → 20.0 migration status
 
-Generated 2026-12-04 12:47 UTC · 47 repos · 2182 modules tracked
+Generated 2026-12-04 12:48 UTC · 47 repos · 2182 modules tracked
 
 ## Totals
 
@@ -16,105 +16,7 @@ Generated 2026-12-04 12:47 UTC · 47 repos · 2182 modules tracked
 
 ## Changes since last run
 
-### blocked-by-deps → claimed-by-others (1)
-- edi/account_invoice_import
-
-### blocked-by-deps → todo (7)
-- account-financial-reporting/account_purchase_stock_report_non_billed
-- bank-statement-import/account_statement_import_online_wise
-- bank-statement-import/account_statement_import_paypal
-- edi/account_invoice_download
-- edi/account_invoice_import_simple_pdf
-- product-attribute/product_supplierinfo_incoterm
-- purchase-workflow/purchase_advance_payment_line
-
-### merged-in-fork → ready-for-upstream-pr (6)
-- crm/crm_project_create
-- reporting-engine/kpi
-- sale-workflow/sales_team_security_sale
-- server-backend/base_user_role_company
-- server-backend/base_user_role_history
-- server-tools/tracking_manager_domain
-
-### new candidates (13)
-- account-analytic/hr_expense_sheet_analytic_tag
-- account-invoicing/account_invoice_line_mass_edit
-- dms/dms_action
-- manufacture/mrp_finished_backorder_product
-- manufacture/mrp_production_consumption_warning
-- manufacture/mrp_production_inherit_lot
-- multi-company/account_reconcile_model_multicompany_propagate
-- pos/pos_order_mark_paid
-- product-attribute/product_attribute_variant_rules
-- product-attribute/product_supplierinfo_group
-- product-attribute/product_uom_reference
-- social/mail_composer_template_search
-- social/mail_message_import
-
-### removed from report (35)
-- account-financial-tools/account_check_deposit
-- account-financial-tools/account_journal_restrict_mode
-- account-financial-tools/account_lock_date_update
-- account-financial-tools/account_move_post_date_user
-- account-invoicing/account_invoice_crm_tag
-- account-invoicing/account_invoice_subscription_per_contact
-- account-invoicing/account_move_auto_post_ref
-- account-reconcile/account_statement_base
-- crm/crm_stage_mail
-- dms/dms_user_role
-- knowledge/document_page_access_group
-- knowledge/document_url
-- manufacture/mrp_multi_level_estimate
-- manufacture/mrp_workorder_sequence
-- multi-company/account_invoice_inter_company
-- multi-company/crm_lost_reason_multi_company
-- partner-contact/partner_capital
-- partner-contact/partner_contact_gender
-- product-attribute/product_code_unique
-- product-attribute/uom_alias
-- project/project_task_description_template
-- purchase-workflow/product_supplierinfo_purchase_contact
-- report-print-send/base_report_to_printer
-- sale-workflow/sale_invoice_frequency
-- sale-workflow/sales_team_security
-- server-auth/impersonate_login
-- server-backend/base_external_dbsource
-- server-backend/base_external_dbsource_mysql
-- server-backend/base_user_role
-- server-tools/tracking_manager
-- server-ux/mail_message_destiny_link_template
-- stock-logistics-workflow/sale_stock_picking_invoice_link
-- stock-logistics-workflow/stock_production_lot_active
-- timesheet/hr_timesheet_portal
-- web/web_chatter_position
-
-### todo → blocked-by-deps (1)
-- stock-logistics-workflow/stock_picking_batch_invoice_frequency
-
-### todo → claimed-by-others (22)
-- account-reconcile/account_move_line_reconcile_manual
-- bank-payment/account_banking_sepa_credit_transfer
-- connector-telephony/voip_oca
-- crm/crm_salesperson_planner
-- edi/base_import_pdf_by_template_account
-- knowledge/document_page_access_group_user_role
-- manufacture/mrp_bom_hierarchy
-- manufacture/mrp_progress_button
-- manufacture/mrp_subcontracting_skip_no_negative
-- multi-company/mail_multicompany
-- pos/pos_full_refund
-- product-attribute/product_sticker
-- purchase-workflow/purchase_open_qty
-- queue/base_import_async
-- report-print-send/base_report_to_printer_websocket
-- sale-workflow/sale_multi_template_application
-- server-backend/base_external_dbsource_mssql
-- server-ux/document_quick_access
-- stock-logistics-warehouse/account_move_line_product
-- stock-logistics-workflow/purchase_stock_picking_invoice_link
-- stock-logistics-workflow/stock_readonly
-- timesheet/crm_timesheet
-
+_none_
 ## Per repo
 
 | repo | todo | skipped-relevancy | claimed-by-others | blocked-by-deps | pr-to-fork | merged-in-fork | ready-for-upstream-pr |
@@ -169,3 +71,8 @@ Generated 2026-12-04 12:47 UTC · 47 repos · 2182 modules tracked
 
 ## Notes from this run
 
+- 2026-12-04: the scan on file was a week old, so the sync workflow was triggered via the REST API; it succeeded (about 55 min).
+- Relevancy: 14 new modules judged `relevant` by an Opus subagent from its own knowledge (it could not read OCA manifests); none skipped. `product_uom_reference` may overlap with the reworked UoM in 19+, worth a look.
+- Migration, review and repair: not run. Same blocker as last week: no add_repo tool, and GitHub access is limited to BADEP/addons and BADEP/oca-migration-tools, so no BADEP fork could be pushed to.
+- Waiting: 25 modules ready to migrate and 22 fork PRs with failing CI.
+- Human decision: create a new scheduled task from a claude.ai chat with every BADEP fork attached (push), and also read access to the OCA repos for relevancy checks.
