@@ -13,7 +13,7 @@ manufacture,mrp_bom_line_uom_rounding,18.0,no,relevant,"enforces UoM rounding on
 manufacture,mrp_bom_location,18.0,no,relevant,"adds location on BoM and components, not in core",,,,1229,,mrp,ok,,,,,,,yes,todo,2026-12-04,
 manufacture,mrp_bom_note,19.0,no,,,ristecona,https://github.com/OCA/manufacture/pull/1898,45,708,,mrp,ok,,20.0-mig-mrp_bom_note,,,,,yes,ready-for-upstream-pr,2026-12-04,
 manufacture,mrp_bom_select_product_variant,18.0,no,relevant,"variant-first BoM UX change, not native",,,,254,,mrp,ok,,,,,,,yes,todo,2026-12-04,
-manufacture,mrp_bom_tracking,19.0,no,,,ristecona,https://github.com/OCA/manufacture/pull/1895,45,3481,migrate; 1 PR(s) to port,mrp,ok,,20.0-mig-mrp_bom_tracking,,,,,yes,ready-for-upstream-pr,2026-12-04,
+manufacture,mrp_bom_tracking,19.0,no,,,ristecona,https://github.com/OCA/manufacture/pull/1895,45,3481,⚠️	Migration of [1mmrp_bom_tracking[0m seems handled in this PR: | We invite you to review this PR instead of opening a new one. Thank you! | ℹ️  [1mmrp_bom_tracking[0m can be migrated from [1m19,mrp,ok,,20.0-mig-mrp_bom_tracking,,,,,yes,ready-for-upstream-pr,2026-12-04,
 manufacture,mrp_bom_version,18.0,no,relevant,BoM versioning states not provided by Community core,,,,586,migrate,mrp,ok,,,,,,,yes,todo,2026-12-04,
 manufacture,mrp_bom_warn_message_oca,18.0,no,relevant,"configurable BoM warning on MOs, not in core",,,,250,migrate,mrp,ok,,,,,,,yes,todo,2026-12-04,
 manufacture,mrp_bom_widget_section_and_note_one2many,18.0,no,relevant,"sections and notes in BoM lines, not native",,,,1013,migrate,mrp account,ok,,,,,,,yes,todo,2026-12-04,

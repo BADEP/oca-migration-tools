@@ -166,7 +166,7 @@ hr,hr_employee_age,0,0,0,2,0,0,formatting,False
 hr,hr_employee_document,-20,0,0,-26,-5,-3,review,True
 hr,hr_employee_firstname,0,0,0,3,0,0,formatting,False
 hr,hr_employee_language,0,0,0,0,0,-3,review,True
-hr,hr_employee_medical_examination,-4,-21,0,0,-9,-3,review,True
+hr,hr_employee_medical_examination,-4,-21,0,4,-9,-3,review,True
 hr,hr_employee_partner_external,0,0,0,0,-1,-3,review,True
 hr,hr_employee_relative,-2,0,0,-1,1,-3,review,True
 hr,hr_employee_second_lastname,-9,0,0,0,-3,0,review,True
@@ -367,7 +367,7 @@ purchase-workflow,sale_purchase_force_vendor,-4,0,0,-68,-44,0,review,True
 purchase-workflow,supplier_calendar,-1,0,0,4,0,-3,review,True
 queue,test_queue_job,-7,2,0,-216,0,0,review,True
 reporting-engine,base_comment_template,-1,-8,-1,0,-41,-1,review,True
-reporting-engine,bi_sql_editor,3,0,-1,0,-25,-6,review,True
+reporting-engine,bi_sql_editor,-5,0,-1,0,-25,-6,review,True
 reporting-engine,bi_view_editor,0,0,0,0,0,0,formatting,False
 reporting-engine,kpi,-57,-38,-1,-1,2,0,review,True
 reporting-engine,pdf_xml_attachment,0,0,0,0,0,0,formatting,False
@@ -412,7 +412,7 @@ sale-workflow,sale_global_discount,0,0,0,4,-11,-3,review,True
 sale-workflow,sale_invoice_blocking,0,0,0,2,0,0,formatting,False
 sale-workflow,sale_invoice_to_partner,0,0,-20,0,0,0,formatting,False
 sale-workflow,sale_last_price_info,0,0,0,0,0,0,formatting,False
-sale-workflow,sale_line_name_option,1,0,0,0,0,0,review,True
+sale-workflow,sale_line_name_option,-13,0,-35,-20,0,0,review,True
 sale-workflow,sale_manual_delivery,-1,-24,0,4,-1,3,review,True
 sale-workflow,sale_minimum_amount,0,0,-65,2,0,0,formatting,False
 sale-workflow,sale_order_approval_block,0,0,0,0,0,0,formatting,False
@@ -443,7 +443,6 @@ sale-workflow,sale_order_show_full_address,0,0,0,0,0,0,formatting,False
 sale-workflow,sale_order_tag,-1,-12,0,0,-3,-2,review,True
 sale-workflow,sale_order_warehouse_header,-2,0,0,0,0,0,review,True
 sale-workflow,sale_partner_address_restrict,0,0,-88,2,0,0,formatting,False
-sale-workflow,sale_partner_delay,0,0,-10,0,0,0,formatting,False
 sale-workflow,sale_partner_incoterm,0,0,-179,0,-5,-3,review,True
 sale-workflow,sale_partner_selectable_option,0,-1,-56,2,-14,-3,review,True
 sale-workflow,sale_pricelist_display_surcharge,-1,0,0,2,0,0,review,True
@@ -452,14 +451,14 @@ sale-workflow,sale_procurement_group_by_line,0,0,0,0,1,-3,review,True
 sale-workflow,sale_product_multi_add,1,0,-5,-65,0,-3,review,True
 sale-workflow,sale_product_set,-3,-3,-3027,4,-3,-3,review,True
 sale-workflow,sale_purchase_stock_auto_confirm,0,0,0,3,0,0,formatting,False
-sale-workflow,sale_require_po_doc,0,0,-20,2,-8,-3,review,True
+sale-workflow,sale_require_po_doc,0,-3,-20,2,-8,-3,review,True
 sale-workflow,sale_shipping_info_helper,0,0,0,2,-23,-3,review,True
 sale-workflow,sale_stock_delivery_address,-1,2,0,0,-2,-3,review,True
 sale-workflow,sale_stock_delivery_state,0,0,0,0,-13,0,formatting,False
 sale-workflow,sale_stock_partner_warehouse,1,0,-89,2,-6,-3,review,True
 sale-workflow,sale_stock_picking_blocking,0,0,-822,0,-3,0,formatting,False
 sale-workflow,sale_stock_picking_note,0,0,-163,2,-13,-3,review,True
-sale-workflow,sale_stock_reference_by_line,-45,0,0,-32,-5,-3,review,True
+sale-workflow,sale_stock_reference_by_line,-48,0,0,-104,-5,-3,review,True
 sale-workflow,sale_substate,0,2,0,1,-7,-3,review,True
 sale-workflow,sale_transaction_form_link,2,2,0,0,-2,-3,review,True
 sale-workflow,sale_validity_auto_cancel,0,2,-26,1,-15,-3,review,True
@@ -535,7 +534,7 @@ stock-logistics-warehouse,stock_picking_type_user_restriction,0,-39,0,0,0,-2,rev
 stock-logistics-warehouse,stock_picking_volume,-1,4,0,0,0,0,review,True
 stock-logistics-warehouse,stock_putaway_product_template,0,0,0,0,-3,-3,review,True
 stock-logistics-warehouse,stock_secondary_unit,9,-1,0,1,0,0,review,True
-stock-logistics-warehouse,stock_vlm_mgmt,-5,0,0,0,-8,-5,review,True
+stock-logistics-warehouse,stock_vlm_mgmt,-5,1,-26,0,-8,-23,review,True
 stock-logistics-warehouse,stock_warehouse_security,0,-92,0,-2,-3,6,review,True
 stock-logistics-workflow,product_customerinfo_picking,13,2,0,1,-2,-3,review,True
 stock-logistics-workflow,sale_line_returned_qty,0,0,0,-14,-5,-3,review,True

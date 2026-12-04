@@ -1,22 +1,28 @@
 # OCA → 20.0 migration status
 
-Generated 2026-12-04 12:48 UTC · 47 repos · 2182 modules tracked
+Generated 2026-12-04 18:24 UTC · 47 repos · 2181 modules tracked
 
 ## Totals
 
 | status | modules |
 |---|---:|
-| todo | 1008 |
+| todo | 1009 |
 | skipped-relevancy | 31 |
-| claimed-by-others | 213 |
+| claimed-by-others | 212 |
 | blocked-by-deps | 317 |
 | pr-to-fork | 24 |
 | merged-in-fork | 100 |
-| ready-for-upstream-pr | 489 |
+| ready-for-upstream-pr | 488 |
 
 ## Changes since last run
 
-_none_
+### new candidates (1)
+- purchase-workflow/purchase_date_planned_manual
+
+### removed from report (2)
+- purchase-workflow/purchase_order_uninvoiced_amount
+- sale-workflow/sale_partner_delay
+
 ## Per repo
 
 | repo | todo | skipped-relevancy | claimed-by-others | blocked-by-deps | pr-to-fork | merged-in-fork | ready-for-upstream-pr |
@@ -51,11 +57,11 @@ _none_
 | [pos](pos.csv) | 43 | 2 | 5 | 11 | 1 | 1 | 2 |
 | [product-attribute](product-attribute.csv) | 67 | 1 | 7 | 13 | 0 | 4 | 31 |
 | [project](project.csv) | 31 | 1 | 2 | 2 | 1 | 1 | 32 |
-| [purchase-workflow](purchase-workflow.csv) | 60 | 2 | 7 | 14 | 0 | 4 | 40 |
+| [purchase-workflow](purchase-workflow.csv) | 61 | 2 | 6 | 14 | 0 | 4 | 40 |
 | [queue](queue.csv) | 3 | 0 | 4 | 0 | 0 | 0 | 1 |
 | [report-print-send](report-print-send.csv) | 4 | 0 | 3 | 2 | 0 | 0 | 0 |
 | [reporting-engine](reporting-engine.csv) | 13 | 0 | 2 | 4 | 1 | 1 | 14 |
-| [sale-workflow](sale-workflow.csv) | 87 | 2 | 9 | 27 | 1 | 20 | 62 |
+| [sale-workflow](sale-workflow.csv) | 87 | 2 | 9 | 27 | 1 | 20 | 61 |
 | [server-auth](server-auth.csv) | 11 | 0 | 7 | 6 | 0 | 1 | 7 |
 | [server-backend](server-backend.csv) | 11 | 0 | 1 | 0 | 0 | 0 | 4 |
 | [server-tools](server-tools.csv) | 26 | 0 | 5 | 6 | 0 | 1 | 23 |
@@ -71,8 +77,3 @@ _none_
 
 ## Notes from this run
 
-- 2026-12-04: the scan on file was a week old, so the sync workflow was triggered via the REST API; it succeeded (about 55 min).
-- Relevancy: 14 new modules judged `relevant` by an Opus subagent from its own knowledge (it could not read OCA manifests); none skipped. `product_uom_reference` may overlap with the reworked UoM in 19+, worth a look.
-- Migration, review and repair: not run. Same blocker as last week: no add_repo tool, and GitHub access is limited to BADEP/addons and BADEP/oca-migration-tools, so no BADEP fork could be pushed to.
-- Waiting: 25 modules ready to migrate and 22 fork PRs with failing CI.
-- Human decision: create a new scheduled task from a claude.ai chat with every BADEP fork attached (push), and also read access to the OCA repos for relevancy checks.
