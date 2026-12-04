@@ -1,5 +1,5 @@
 repo,module,source_branch,in_upstream_target,relevancy,relevancy_rationale,claimed_by,upstream_open_pr,claim_age_days,downloads,oca_port,deps,deps_status,deps_blocking,our_mig_branch,our_fork_pr,ci,diff_lines,diff_review,self_maintained,status,last_run,notes
-multi-company,account_reconcile_model_multicompany_propagate,18.0,no,,,,,,891,,account,ok,,,,,,,yes,todo,2026-12-04,
+multi-company,account_reconcile_model_multicompany_propagate,18.0,no,relevant,Cross-company reconcile model copy not native (manifest not checked),,,,891,,account,ok,,,,,,,yes,todo,2026-12-04,
 multi-company,calendar_event_multi_company,18.0,no,relevant,Adds company restriction on calendar events missing from core,,,,617,,calendar,ok,,,,,,,yes,todo,2026-12-04,
 multi-company,calendar_event_type_multi_company,19.0,no,,,,,,780,,calendar,ok,,20.0-mig-calendar_event_type_multi_company,,,,,yes,ready-for-upstream-pr,2026-12-04,
 multi-company,crm_stage_multi_company,18.0,no,relevant,Adds company restriction on CRM stages missing from core,JasminSForgeFlow,https://github.com/OCA/multi-company/pull/1099,14,590,,crm,ok,,,,,,,yes,claimed-by-others,2026-12-04,

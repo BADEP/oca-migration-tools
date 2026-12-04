@@ -19,7 +19,7 @@ account-invoicing,account_invoice_discount_date,19.0,no,,,BhaveshHeliconia,https
 account-invoicing,account_invoice_discount_display_amount,18.0,no,relevant,Total discount amount display on invoices is not native,,,,956,,base account,ok,,,,,,,yes,todo,2026-12-04,
 account-invoicing,account_invoice_fiscal_position_update,18.0,no,deprecated-upstream,"Description states obsolete and unmaintained, core recomputes taxes on fiscal position change",,,,749,,account,ok,,,,,,,yes,skipped-relevancy,2026-12-04,
 account-invoicing,account_invoice_fixed_discount,19.0,no,,,tao-thewarat,https://github.com/OCA/account-invoicing/pull/2539,17,4853,,account,ok,,20.0-mig-account_invoice_fixed_discount,,,,,yes,ready-for-upstream-pr,2026-12-04,
-account-invoicing,account_invoice_line_mass_edit,18.0,no,,,,,,320,,account,ok,,,,,,,yes,todo,2026-12-04,
+account-invoicing,account_invoice_line_mass_edit,18.0,no,relevant,"Dedicated bulk-edit wizard, no known native equivalent (manifest not checked)",,,,320,,account,ok,,,,,,,yes,todo,2026-12-04,
 account-invoicing,account_invoice_line_sequence,18.0,no,relevant,Visible printed line numbering is not provided by core,,,,388,,account,ok,,,,,,,yes,todo,2026-12-04,
 account-invoicing,account_invoice_mass_sending,17.0,no,native-in-target,Core send wizard processes multiple invoices asynchronously via cron since 17.0,,,,1199,,account queue_job,ok,,,,,,,yes,skipped-relevancy,2026-12-04,
 account-invoicing,account_invoice_merge,19.0,no,,,yabdelhamed,https://github.com/OCA/account-invoicing/pull/2551,13,1513,,account,ok,,20.0-mig-account_invoice_merge,,,,,yes,ready-for-upstream-pr,2026-12-04,
