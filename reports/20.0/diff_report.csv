@@ -21,18 +21,14 @@ account-financial-tools,account_account_tag_code,0,0,0,0,0,-3,review,True
 account-financial-tools,account_asset_force_account,-3,0,0,0,0,0,review,True
 account-financial-tools,account_asset_management,-141,-168,-12528,-21,-4,-7,review,True
 account-financial-tools,account_chart_update,4,0,-1,-6,0,-3,review,True
-account-financial-tools,account_check_deposit,1,-16,-1,-6,0,3,review,True
 account-financial-tools,account_fiscal_position_allowed_journal,0,0,0,0,0,0,formatting,False
 account-financial-tools,account_fiscal_position_vat_check,0,4,-1,0,-2,-3,review,True
 account-financial-tools,account_fiscal_year,0,-9,0,0,-8,-2,review,True
 account-financial-tools,account_invoice_constraint_chronology,-3,0,-1,2,0,0,review,True
 account-financial-tools,account_journal_general_sequence,3,8,0,0,-8,-3,review,True
 account-financial-tools,account_journal_lock_date,2,1,-1,1,-1,-3,review,True
-account-financial-tools,account_journal_restrict_mode,0,0,0,0,-2,-3,review,True
 account-financial-tools,account_loan,-1,0,-14,0,-5,-3,review,True
-account-financial-tools,account_lock_date_update,1,0,-1,0,-5,-3,review,True
 account-financial-tools,account_move_name_sequence,-29,7,-52,-24,0,-2,review,True
-account-financial-tools,account_move_post_date_user,0,0,0,0,2,-3,review,True
 account-financial-tools,account_move_print,0,-1,0,0,-4,0,review,True
 account-financial-tools,account_move_template,-10,-20,-1,0,0,1,review,True
 account-financial-tools,account_move_total_by_account_internal_group,0,0,0,0,-18,-3,review,True
@@ -42,10 +38,9 @@ account-financial-tools,account_payroll_sheet_import,-20,-21,-56,-47,-17,2,revie
 account-invoicing,account_billing,-204,-121,-1589,-85,-51,-1,review,True
 account-invoicing,account_global_discount,-2,-17,0,6,-9,-2,review,True
 account-invoicing,account_invoice_clearing,0,0,0,0,0,0,formatting,False
-account-invoicing,account_invoice_crm_tag,0,0,0,2,-2,-3,review,True
 account-invoicing,account_invoice_discount_date,0,0,0,0,0,-3,review,True
 account-invoicing,account_invoice_fixed_discount,0,3,0,11,0,0,review,True
-account-invoicing,account_invoice_merge,-5,2,-2,5,-27,-3,review,True
+account-invoicing,account_invoice_merge,-3,2,-2,5,-27,-3,review,True
 account-invoicing,account_invoice_pricelist,-5,-6,-2,0,-6,-3,review,True
 account-invoicing,account_invoice_pricelist_sale,0,0,0,0,0,0,formatting,False
 account-invoicing,account_invoice_refund_code,0,0,0,1,-12,-3,review,True
@@ -54,7 +49,7 @@ account-invoicing,account_invoice_show_currency_rate,0,0,0,0,-23,-3,review,True
 account-invoicing,account_invoice_tax_note,0,-3,0,0,-13,-3,review,True
 account-invoicing,account_invoice_transmit_method,13,-1,-2,0,-25,-3,review,True
 account-invoicing,account_invoice_tree_currency,0,0,0,0,0,0,formatting,False
-account-invoicing,account_manual_currency,-1,0,0,-8,-11,-3,review,True
+account-invoicing,account_manual_currency,-1,0,-114,-8,-11,-3,review,True
 account-invoicing,account_move_cancel_confirm,0,0,-48,0,0,0,formatting,False
 account-invoicing,account_move_pivot_view,0,0,0,2,0,0,formatting,False
 account-invoicing,account_move_substate,0,1,0,2,-19,-3,review,True
@@ -74,7 +69,6 @@ account-invoicing,stock_picking_invoicing,-34,-13,0,-3,0,0,review,True
 account-invoicing,stock_picking_return_refund_option,0,0,0,-17,-2,-3,review,True
 account-reconcile,account_mass_reconcile,0,0,0,0,0,0,formatting,False
 account-reconcile,account_reconcile_model_oca,-18,0,0,1,0,0,review,True
-account-reconcile,account_statement_base,0,3,-136,0,-19,-3,review,True
 bank-payment,account_payment_mode,-5,-42,0,-7,-6,0,review,True
 commission,account_commission_oca,-2,-29,-586,0,-11,-2,review,True
 commission,commission_oca,-16,-105,-957,0,-6,-2,review,True
@@ -103,7 +97,7 @@ crm,crm_partner_assign,0,-8,0,2,0,0,review,True
 crm,crm_phonecall,-4,-1,-1,0,5,-3,review,True
 crm,crm_phonecall_summary_predefined,1,0,-1,0,0,-3,review,True
 crm,crm_project_create,0,1,0,0,0,-3,review,True
-crm,crm_won_restrict_per_stage,0,0,0,2,-9,-3,review,True
+crm,crm_won_restrict_per_stage,0,-4,0,2,-9,-3,review,True
 crm,marketing_crm_partner,0,0,-1,2,0,0,formatting,False
 crm,srm,-18,-27,0,0,-10,-3,review,True
 delivery-carrier,delivery_carrier_account,-1,-10,0,2,0,1,review,True
@@ -126,7 +120,7 @@ e-commerce,website_sale_b2x_alt_price,4,-14,0,0,-2,0,review,True
 e-commerce,website_sale_barcode_search,2,0,0,2,-5,-3,review,True
 e-commerce,website_sale_cart_expire,0,2,0,11,-3,-3,review,True
 e-commerce,website_sale_charge_payment_fee,0,0,-2,1,-18,-3,review,True
-e-commerce,website_sale_checkout_skip_payment,0,-10,0,-4,3,-3,review,True
+e-commerce,website_sale_checkout_skip_payment,0,-10,-7,-4,3,-3,review,True
 e-commerce,website_sale_comparison_specification_variant,-21,-41,0,-175,-8,-2,review,True
 e-commerce,website_sale_hide_empty_category,0,0,0,1,-2,-3,review,True
 e-commerce,website_sale_hide_no_variant_attributes,-10,-3,0,-10,0,0,review,True
@@ -165,11 +159,11 @@ edi,base_edi,0,0,0,0,0,-3,review,True
 edi,base_ubl,0,0,0,0,0,0,formatting,False
 edi,base_ubl_generate,-6,0,0,-3,0,0,review,True
 field-service,base_territory,0,0,0,0,-6,-3,review,True
-geospatial,web_leaflet_lib,0,0,0,0,0,0,formatting,False
+geospatial,web_leaflet_lib,0,0,0,-119,-3,0,tests-missing,False
 hr,hr_course,1,-38,0,2,-3,-3,review,True
 hr,hr_department_code,0,0,0,0,-3,-3,review,True
 hr,hr_employee_age,0,0,0,2,0,0,formatting,False
-hr,hr_employee_document,-20,0,0,2,-5,-3,review,True
+hr,hr_employee_document,-20,0,0,-26,-5,-3,review,True
 hr,hr_employee_firstname,0,0,0,3,0,0,formatting,False
 hr,hr_employee_language,0,0,0,0,0,-3,review,True
 hr,hr_employee_medical_examination,-4,-21,0,0,-9,-3,review,True
@@ -202,7 +196,7 @@ partner-contact,base_country_state_translatable,0,0,0,0,0,0,formatting,False
 partner-contact,base_location,4,-2,-346,0,-14,0,review,True
 partner-contact,base_location_nuts,-2,0,-1,-1,-21,-3,review,True
 partner-contact,base_partner_company_group,0,0,0,2,6,-3,review,True
-partner-contact,base_partner_sequence,0,0,-1,2,-20,0,formatting,False
+partner-contact,base_partner_sequence,-1,0,-1,2,-20,0,review,True
 partner-contact,crm_partner_company_group,0,-6,0,0,-13,0,review,True
 partner-contact,partner_address_street3,0,-6,-1,0,0,-3,review,True
 partner-contact,partner_auto_archive,0,0,0,0,-17,-3,review,True
@@ -216,7 +210,6 @@ partner-contact,partner_contact_address_default,0,0,0,6,1,-3,review,True
 partner-contact,partner_contact_age_range,0,0,0,1,-6,-3,review,True
 partner-contact,partner_contact_birthdate,0,0,-1,0,-1,0,formatting,False
 partner-contact,partner_contact_birthplace,0,0,0,0,1,0,formatting,True
-partner-contact,partner_contact_gender,0,0,-1,0,0,-3,review,True
 partner-contact,partner_contact_job_position,0,0,-1,0,0,-3,review,True
 partner-contact,partner_contact_nationality,0,0,-1,0,3,-3,review,True
 partner-contact,partner_contact_role,0,4,0,0,-3,0,review,True
@@ -229,7 +222,7 @@ partner-contact,partner_department,0,0,0,0,0,0,formatting,False
 partner-contact,partner_email_check,2,0,0,0,-8,-3,review,True
 partner-contact,partner_email_duplicate_warn,0,2,0,2,-29,-2,review,True
 partner-contact,partner_fax,0,0,0,0,-16,-3,review,True
-partner-contact,partner_firstname,21,-10,-658,-2,-1,0,review,True
+partner-contact,partner_firstname,-5,-10,-658,-147,-11,0,review,True
 partner-contact,partner_identification,-4,-8,-45,0,-52,-3,review,True
 partner-contact,partner_identification_eori,1,0,0,2,-18,-3,review,True
 partner-contact,partner_identification_gln,1,0,0,0,-6,-3,review,True
@@ -264,7 +257,6 @@ product-attribute,product_category_product_link,1,0,0,0,-2,-3,review,True
 product-attribute,product_category_type,1,4,0,0,-1,-3,review,True
 product-attribute,product_category_uom,-1,0,0,2,0,0,review,True
 product-attribute,product_class,0,0,0,0,0,0,formatting,False
-product-attribute,product_code_unique,0,0,0,3,0,0,formatting,False
 product-attribute,product_company_default,0,-2,0,2,-2,-3,review,True
 product-attribute,product_cost_security,8,0,0,2,-6,-3,review,True
 product-attribute,product_customerinfo,-4,0,0,4,0,-3,review,True
@@ -295,7 +287,6 @@ product-attribute,product_usability,0,21,0,0,-12,-3,review,True
 product-attribute,product_user,0,0,0,0,0,0,formatting,False
 product-attribute,purchase_product_template_tags,0,2,0,0,-11,-3,review,True
 product-attribute,sale_product_matrix_secondary_unit,-1,0,0,0,0,9,review,True
-product-attribute,uom_alias,0,0,0,0,0,0,formatting,False
 project,project_forecast_line,-1,-5,0,10,0,1,review,True
 project,project_group,-1,-24,0,2,0,0,review,True
 project,project_hr,-21,0,0,-40,-14,-3,review,True
@@ -314,7 +305,6 @@ project,project_task_ancestor,2,0,0,0,0,0,review,True
 project,project_task_code,-5,0,-1,-24,2,-3,review,True
 project,project_task_customer_ref,0,0,0,0,0,0,formatting,False
 project,project_task_default_user,0,0,0,-26,2,0,tests-missing,True
-project,project_task_description_template,-132,-96,-349,-191,-78,-3,review,True
 project,project_task_name_with_id,1,-1,0,0,-9,-3,review,True
 project,project_task_note,0,0,0,0,-5,-3,review,True
 project,project_task_parent_due_auto,-2,0,0,-6,0,-3,review,True
@@ -375,7 +365,7 @@ purchase-workflow,purchase_uom_discrete,0,0,0,0,0,0,formatting,False
 purchase-workflow,purchase_v12_control_menu,0,0,0,0,-1,-3,review,True
 purchase-workflow,sale_purchase_force_vendor,-4,0,0,-68,-44,0,review,True
 purchase-workflow,supplier_calendar,-1,0,0,4,0,-3,review,True
-queue,test_queue_job,0,2,0,-181,0,0,review,True
+queue,test_queue_job,-7,2,0,-216,0,0,review,True
 reporting-engine,base_comment_template,-1,-8,-1,0,-41,-1,review,True
 reporting-engine,bi_sql_editor,3,0,-1,0,-25,-6,review,True
 reporting-engine,bi_view_editor,0,0,0,0,0,0,formatting,False
@@ -400,7 +390,7 @@ sale-workflow,portal_sale_order_search,0,0,0,0,8,-3,review,True
 sale-workflow,product_customerinfo_elaboration,1,0,0,2,-8,-3,review,True
 sale-workflow,product_customerinfo_sale,0,0,0,2,-6,0,formatting,False
 sale-workflow,product_form_sale_link,-1,0,0,0,-1,0,review,True
-sale-workflow,sale_advance_payment,-7,1,0,6,-9,-3,review,True
+sale-workflow,sale_advance_payment,-33,1,0,-115,-9,-3,review,True
 sale-workflow,sale_automatic_workflow,-36,0,-1,0,-3,-3,review,True
 sale-workflow,sale_automatic_workflow_job,0,0,0,0,-15,-3,review,True
 sale-workflow,sale_blanket_order,1,0,0,0,-28,-3,review,True
@@ -410,7 +400,7 @@ sale-workflow,sale_company_currency,0,0,0,0,0,0,formatting,False
 sale-workflow,sale_confirm_group,0,0,0,4,0,0,formatting,False
 sale-workflow,sale_delivery_split_date,-4,2,0,1,-3,0,review,True
 sale-workflow,sale_delivery_state,4,3,0,-2,0,0,review,True
-sale-workflow,sale_elaboration,2,3,0,2,-2,-3,review,True
+sale-workflow,sale_elaboration,5,3,0,2,-2,-3,review,True
 sale-workflow,sale_elaboration_brand,0,0,0,0,11,-3,review,True
 sale-workflow,sale_exception,-7,-9,-1,0,45,-3,review,True
 sale-workflow,sale_exception_line_tooltip,0,0,0,0,0,0,formatting,False
@@ -420,12 +410,11 @@ sale-workflow,sale_force_invoiced_quantity,0,1,0,0,-25,-3,review,True
 sale-workflow,sale_fully_invoiced,0,1,0,0,-3,-3,review,True
 sale-workflow,sale_global_discount,0,0,0,4,-11,-3,review,True
 sale-workflow,sale_invoice_blocking,0,0,0,2,0,0,formatting,False
-sale-workflow,sale_invoice_frequency,0,-1,-42,0,-10,-3,review,True
 sale-workflow,sale_invoice_to_partner,0,0,-20,0,0,0,formatting,False
 sale-workflow,sale_last_price_info,0,0,0,0,0,0,formatting,False
 sale-workflow,sale_line_name_option,1,0,0,0,0,0,review,True
 sale-workflow,sale_manual_delivery,-1,-24,0,4,-1,3,review,True
-sale-workflow,sale_minimum_amount,0,0,-10,2,0,0,formatting,False
+sale-workflow,sale_minimum_amount,0,0,-65,2,0,0,formatting,False
 sale-workflow,sale_order_approval_block,0,0,0,0,0,0,formatting,False
 sale-workflow,sale_order_carrier_auto_assign,-7,2,0,-31,-14,-3,review,True
 sale-workflow,sale_order_disable_user_autosubscribe,0,0,0,0,-20,-3,review,True
@@ -460,7 +449,7 @@ sale-workflow,sale_partner_selectable_option,0,-1,-56,2,-14,-3,review,True
 sale-workflow,sale_pricelist_display_surcharge,-1,0,0,2,0,0,review,True
 sale-workflow,sale_pricelist_global_rule,-16,1,0,2,-26,-3,review,True
 sale-workflow,sale_procurement_group_by_line,0,0,0,0,1,-3,review,True
-sale-workflow,sale_product_multi_add,0,0,0,2,0,-3,review,True
+sale-workflow,sale_product_multi_add,1,0,-5,-65,0,-3,review,True
 sale-workflow,sale_product_set,-3,-3,-3027,4,-3,-3,review,True
 sale-workflow,sale_purchase_stock_auto_confirm,0,0,0,3,0,0,formatting,False
 sale-workflow,sale_require_po_doc,0,0,-20,2,-8,-3,review,True
@@ -475,7 +464,6 @@ sale-workflow,sale_substate,0,2,0,1,-7,-3,review,True
 sale-workflow,sale_transaction_form_link,2,2,0,0,-2,-3,review,True
 sale-workflow,sale_validity_auto_cancel,0,2,-26,1,-15,-3,review,True
 sale-workflow,sale_wishlist,1,0,-36,2,-15,-3,review,True
-sale-workflow,sales_team_security,-21,2,-61,2,8,-3,review,True
 sale-workflow,sales_team_security_sale,0,-37,0,2,0,4,review,True
 server-auth,auth_api_key,-3,0,0,0,-34,-3,review,True
 server-auth,auth_api_key_group,0,0,0,0,-6,-3,review,True
@@ -483,12 +471,9 @@ server-auth,auth_oauth_multi_token,0,0,0,0,-4,-3,review,True
 server-auth,auth_oidc,1,0,0,3,-11,0,review,True
 server-auth,auth_session_timeout,1,0,0,5,-6,-3,review,True
 server-auth,auth_user_case_insensitive,0,0,0,0,0,0,formatting,False
-server-auth,impersonate_login,-6,0,-226,0,0,0,review,True
 server-auth,password_security,-15,-31,-1,5,0,1,review,True
 server-auth,user_log_view,0,2,0,0,-9,-3,review,True
-server-backend,base_external_dbsource,-2,-11,-1,0,-2,-2,review,True
 server-backend,base_global_discount,0,-11,0,0,-2,-2,review,True
-server-backend,base_user_role,19,0,-14,-62,-3,0,review,True
 server-backend,base_user_role_company,0,0,0,0,0,0,formatting,False
 server-backend,base_user_role_history,-1,-13,0,7,0,2,review,True
 server-backend,server_action_navigate,0,0,0,0,2,-3,review,True
@@ -506,7 +491,7 @@ server-tools,bus_alt_connection,25,0,0,0,-5,-3,review,True
 server-tools,database_cleanup,5,0,-1,25,0,0,review,True
 server-tools,dbfilter_from_header,0,0,0,0,-3,-3,review,True
 server-tools,iap_alternative_provider,0,0,0,0,-15,-3,review,True
-server-tools,jsonifier,1,0,0,0,-26,-3,review,True
+server-tools,jsonifier,-28,0,-48,-56,-43,-3,review,True
 server-tools,module_auto_update,0,0,0,4,2,-3,review,True
 server-tools,module_change_auto_install,-2,0,0,-2,0,0,review,True
 server-tools,onchange_helper,0,0,0,1,-48,-3,review,True
@@ -515,7 +500,6 @@ server-tools,sentry,-8,0,0,3,154,-3,review,True
 server-tools,sequence_python,0,0,0,0,-13,-3,review,True
 server-tools,session_db,1,0,0,-1,-3,-3,review,True
 server-tools,test_auditlog,0,0,0,0,0,0,formatting,False
-server-tools,tracking_manager,7,6,0,17,-1,0,review,True
 server-tools,tracking_manager_domain,11,1,0,0,-1,0,review,True
 server-ux,barcode_action,4,0,0,0,-6,0,review,True
 server-ux,base_cancel_confirm,-26,-2,-46,-1,0,0,review,True
@@ -528,13 +512,12 @@ server-ux,base_substate,-3,0,0,1,0,0,review,True
 server-ux,base_technical_features,-4,0,0,0,-22,-44,review,True
 server-ux,base_tier_validation,-82,-7,-941,0,-1,0,review,True
 server-ux,date_range_account,0,3,-34,0,-8,-3,review,True
-server-ux,mail_message_destiny_link_template,0,-1,0,0,5,-3,review,True
 server-ux,sequence_reset_period,-2,0,0,3,-2,-3,review,True
 social,mail_activity_board,0,0,0,0,1,-3,review,True
 social,mail_attach_existing_attachment,0,0,0,0,0,0,formatting,False
 social,mail_autosubscribe,0,0,0,0,0,0,formatting,False
 social,mail_debrand,1,0,0,0,3,-3,review,True
-social,mail_gateway,7,16,0,0,-21,-3,review,True
+social,mail_gateway,4,16,0,-86,-21,-3,review,True
 social,mail_outbound_static,3,0,0,8,-19,-3,review,True
 social,mail_tracking,2,0,0,0,21,-3,review,True
 social,mass_mailing_partner,0,0,0,0,0,0,formatting,False
@@ -585,12 +568,10 @@ stock-logistics-workflow,stock_picking_reservation_policy,-11,0,0,2,0,0,review,T
 stock-logistics-workflow,stock_picking_return_empty_package,11,0,0,-7,0,0,review,True
 stock-logistics-workflow,stock_picking_return_restricted_qty,-1,0,0,4,0,0,review,True
 stock-logistics-workflow,stock_picking_send_by_mail,0,0,0,0,12,-3,review,True
-stock-logistics-workflow,stock_production_lot_active,0,2,0,2,0,-3,review,True
 stock-logistics-workflow,stock_split_picking,-13,0,0,2,0,0,review,True
 timesheet,hr_timesheet_begin_end,0,0,0,0,2,-3,review,True
 timesheet,hr_timesheet_day_week,1,0,0,2,-1,0,review,True
 timesheet,hr_timesheet_employee_analytic_tag,0,0,0,2,-16,-3,review,True
-timesheet,hr_timesheet_portal,0,-11,0,0,-4,10,review,True
 timesheet,hr_timesheet_task_required,-1,-16,0,2,0,0,review,True
 timesheet,hr_timesheet_task_stage,0,0,0,6,-2,-3,review,True
 timesheet,hr_timesheet_time_control,12,-4,-38,22,-18,-3,review,True
@@ -599,8 +580,7 @@ timesheet,project_timesheet_holidays_dynamic_description,-2,0,0,6,0,0,review,Tru
 timesheet,sale_order_update_timesheet_price,2,3,0,0,0,0,review,True
 timesheet,sale_timesheet_line_exclude,0,-3,0,0,0,0,review,True
 web,web_calendar_slot_duration,5,0,0,120,1,1,review,True
-web,web_chatter_position,-4,-31,-214,102,-21,-174,review,True
-web,web_company_color,34,-9,-267,-24,-19,-3,review,True
+web,web_company_color,10,-15,-267,-40,-29,-3,review,True
 web,web_company_context_highlight,0,0,0,2,-2,-2,review,True
 web,web_date_format_numeric,0,0,0,0,0,0,formatting,False
 web,web_editor_class_selector,2,4,0,41,0,-13,review,True
@@ -612,7 +592,7 @@ web,web_m2x_options_manager,1,6,0,0,3,-3,review,True
 web,web_no_bubble,0,0,0,0,0,0,formatting,False
 web,web_notify,-1,0,0,0,-5,7,review,True
 web,web_notify_upgrade,0,0,0,0,-2,0,formatting,False
-web,web_pwa_customize,-6,0,0,0,0,0,review,True
+web,web_pwa_customize,-45,-24,-57,0,0,0,review,True
 web,web_search_deactivate_autosearch,0,0,0,0,0,0,formatting,False
 web,web_search_with_and,0,0,0,0,0,0,formatting,False
 web,web_theme_classic,0,2,55,0,0,0,review,True
