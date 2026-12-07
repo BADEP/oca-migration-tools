@@ -14,8 +14,15 @@ Hard rules, whatever the request:
   the post-migration diff review (bloat detection) and CI-failure repair only. Do not
   re-implement a script's job by hand.
 - OCA wins every conflict in the forks' target branch.
-- Never open, review or comment on anything in the OCA organisation; never claim a module
-  on OCA's migration issue. Those are human steps.
+- Unattended runs (the weekly task, any scheduled job) never open, review or comment on
+  anything in the OCA organisation, and never claim a module on OCA's migration issue.
+- In a conversation, an agent may act in OCA as kh-badep (push to the branch behind one of
+  Khalid's OCA PRs, comment, edit a PR title or description, link a PR on a migration
+  issue) only after Khalid approves a full description of that exact action: the PR or
+  issue, the diff and old and new head for a push, the exact text for a post or edit. One
+  action at a time, posting only the text he saw; run it yourself rather than handing him
+  commands. Opening an OCA PR stays his decision. Source: Odoo Knowledge "AI Guidelines ·
+  Development & Git" (https://www.badep.ca/odoo/knowledge/232), section 1.
 - Never work on a module that is `claimed-by-others` in `reports/<target>/`.
 - Respect `overrides.csv`; never edit it, humans own it.
 - Disclose AI assistance with the `Assisted-by:` trailer (`config.migrate.ai_trailer`).
