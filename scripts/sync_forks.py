@@ -11,7 +11,8 @@ For every enabled repo:
         is deleted, status -> merged-upstream
       - any other conflict: OCA's side wins, the module is marked self_maintained=no
   * every surviving 20.0-mig-<module> branch is rebased on the fresh OCA/20.0 so the
-    migration branch always starts from upstream
+    migration branch always starts from upstream, except a branch that is the head of an
+    open OCA PR: that one is never pushed or deleted, only listed (behind_open_oca_pr)
 
 Writes sync notes into `<OCA_SCRATCH_DIR>/sync-<repo>.json` which scan.py merges into the CSV.
 """
@@ -121,6 +122,27 @@ def sync_source_branch(path, repo, branch, notes):
         log(f"[{repo}] {branch} diverged; left as is")
 
 
+def branches_behind_open_upstream_prs(repo: str):
+    """Branches of our fork that are the head of an open PR on OCA/<repo>.
+
+    Those branches belong to the OCA PR: pushing to them rewrites the PR and reruns OCA's
+    CI under our name, and deleting one closes the PR. The sync never pushes or deletes
+    them; it only reports them. Returns None when the list cannot be read, and the caller
+    then leaves every mig branch of the repo alone."""
+    heads, page = set(), 1
+    while True:
+        prs = gh_json(["api", f"repos/{UP}/{repo}/pulls?state=open&per_page=100&page={page}"])
+        if not isinstance(prs, list):
+            return None
+        for pr in prs:
+            head = pr.get("head") or {}
+            if ((head.get("repo") or {}).get("owner") or {}).get("login", "").lower() == ORG.lower():
+                heads.add(head.get("ref"))
+        if len(prs) < 100:
+            return heads
+        page += 1
+
+
 def sync_target_branch(path, repo, notes):
     up = f"upstream/{TARGET}"
     ours = f"origin/{TARGET}"
@@ -176,8 +198,19 @@ def sync_target_branch(path, repo, notes):
     notes["merged_upstream"] = merged_upstream
     notes["self_maintained_no"] = sorted(set(overridden))
 
+    upstream_pr_heads = branches_behind_open_upstream_prs(repo)
+    if upstream_pr_heads is None:
+        notes["mig_branches"] = "open OCA PRs unreadable: no mig branch pushed or deleted"
+        log(f"[{repo}] could not list open {UP} PRs; mig branches left alone")
+        return
+    protected = sorted(b for b in upstream_pr_heads if b.startswith(f"{TARGET}-mig-"))
+    if protected:
+        notes["behind_open_oca_pr"] = protected
+
     # cleanup branches for modules now upstream
     for m in merged_upstream:
+        if f"{TARGET}-mig-{m}" in upstream_pr_heads:
+            continue  # deleting it would close the open OCA PR
         run(["git", "push", "origin", "--delete", f"{TARGET}-mig-{m}"], cwd=path, check=False)
         notes["deleted_branches"].append(f"{TARGET}-mig-{m}")
 
@@ -187,8 +220,8 @@ def sync_target_branch(path, repo, notes):
     # A branch already merged into our target is left alone: it is history now.
     for b in mig_branches(path):
         m = b.removeprefix(f"{TARGET}-mig-")
-        if m in merged_upstream:
-            continue
+        if m in merged_upstream or b in upstream_pr_heads:
+            continue  # merged upstream, or the head of an open OCA PR: never pushed
         if run(["git", "merge-base", "--is-ancestor", f"origin/{b}", "origin/" + TARGET],
                cwd=path, check=False).returncode == 0:
             notes.setdefault("merged_in_fork", []).append(m)
