@@ -1,6 +1,5 @@
 repo,module,source_branch,in_upstream_target,relevancy,relevancy_rationale,claimed_by,upstream_open_pr,claim_age_days,downloads,oca_port,deps,deps_status,deps_blocking,our_mig_branch,our_fork_pr,ci,diff_lines,diff_review,self_maintained,status,last_run,notes
-dms,dms,,yes,,,CarlosRoca13,#532,,23127,,,ok,,,,,,,yes,merged-upstream,2026-12-06,
-dms,dms_action,17.0,no,relevant,OCA dms has no native equivalent (manifest not checked),,,,74,,dms base_sparse_field,ok,,,,,,,yes,todo,2026-12-06,
-dms,dms_attachment_link,17.0,no,relevant,"Wizard linking DMS files as record attachments, not yet ported",,,,3384,,dms,ok,,20.0-mig-dms_attachment_link,,,py:0 xml:0 i18n:0 tests:2 docs:0 other:10,"core-api-changes: ir.attachment.datas removed, chatter moved, test no longer relies on demo; needs-human: check Add DMS File button placement",yes,ready-for-upstream-pr,2026-12-06,
-dms,dms_file_sequence,17.0,no,relevant,"Configurable sequence for DMS file records, not yet ported",,,,118,,dms,ok,,,,,,,yes,todo,2026-12-06,
-dms,dms_storage,17.0,no,relevant,Glue storing DMS documents in external OCA fs storages,,,,121,,dms fs_storage,blocked,fs_storage:unknown,,,,,,yes,blocked-by-deps,2026-12-06,
+dms,dms_action,17.0,no,relevant,OCA dms has no native equivalent (manifest not checked),,,,81,migrate,dms base_sparse_field,ok,,,,,,,yes,todo,2026-12-12,
+dms,dms_attachment_link,17.0,no,relevant,"Wizard linking DMS files as record attachments, not yet ported",,,,3346,migrate,dms,ok,,20.0-mig-dms_attachment_link,,,py:0 xml:0 i18n:0 tests:2 docs:0 other:10,"core-api-changes: ir.attachment.datas removed, chatter moved, test no longer relies on demo; needs-human: check Add DMS File button placement",yes,ready-for-upstream-pr,2026-12-12,
+dms,dms_file_sequence,17.0,no,relevant,"Configurable sequence for DMS file records, not yet ported",,,,121,migrate,dms,ok,,,,,,,yes,todo,2026-12-12,
+dms,dms_storage,17.0,no,relevant,Glue storing DMS documents in external OCA fs storages,,,,136,migrate,dms fs_storage,blocked,fs_storage:unknown,,,,,,yes,blocked-by-deps,2026-12-12,
