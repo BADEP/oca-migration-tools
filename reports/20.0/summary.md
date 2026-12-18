@@ -137,3 +137,7 @@ Generated 2026-12-18 13:05 UTC · 47 repos · 2166 modules tracked
 
 ## Notes from this run
 
+- 2026-12-18: the Friday Actions sync had not run by 07:00, so the scheduled task triggered it (completed, success after ~1 h); scan data is from today.
+- Blocked: this run had no GitHub access to the BADEP forks or OCA repos (sessions started by a schedule cannot attach repositories). Nothing was migrated, reviewed, repaired or merged.
+- 22 modules still lack a relevancy verdict and 25 are queued for migration across 17 repos; none recorded, because manifests could not be read.
+- Needed: attach every repo in repos.csv (BADEP forks, push) to the scheduled task, then recreate it from a claude.ai chat.
