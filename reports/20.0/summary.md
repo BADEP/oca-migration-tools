@@ -1,12 +1,12 @@
 # OCA → 20.0 migration status
 
-Generated 2026-12-18 13:05 UTC · 47 repos · 2166 modules tracked
+Generated 2026-12-18 16:49 UTC · 47 repos · 2165 modules tracked
 
 ## Totals
 
 | status | modules |
 |---|---:|
-| todo | 974 |
+| todo | 973 |
 | skipped-relevancy | 31 |
 | claimed-by-others | 248 |
 | blocked-by-deps | 300 |
@@ -16,72 +16,11 @@ Generated 2026-12-18 13:05 UTC · 47 repos · 2166 modules tracked
 
 ## Changes since last run
 
-### blocked-by-deps → claimed-by-others (1)
-- partner-contact/partner_data_vies_populator
-
-### blocked-by-deps → todo (7)
-- e-commerce/website_sale_product_multiple_qty
-- edi/sale_order_import_ubl_requested_delivery
-- product-attribute/product_pricelist_direct_print_website_sale
-- reporting-engine/sql_export_delta
-- reporting-engine/sql_export_excel
-- reporting-engine/sql_export_mail
-- sale-workflow/sale_stock_product_recommendation
-
-### merged-in-fork → ready-for-upstream-pr (1)
-- connector/component_event
-
-### new candidates (10)
-- bank-statement-import/account_statement_line_clearing_date
-- e-commerce/website_sale_comparison_attribute_display_type
-- e-commerce/website_sale_product_pricelist_item_uom
-- multi-company/web_switch_company_favorite
-- purchase-workflow/purchase_order_approved_mrp
-- sale-workflow/sale_order_line_final_price_delivery
-- stock-logistics-warehouse/stock_external_inventory_report
-- stock-logistics-warehouse/stock_external_inventory_report_queue
-- stock-logistics-warehouse/stock_warehouse_quarantine_location_stock_type
-- stock-logistics-warehouse/stock_warehouse_stock_type
-
-### removed from report (13)
-- account-financial-tools/account_chart_update
-- bank-statement-import/account_statement_import_file
-- bank-statement-import/account_statement_import_online
-- connector/component
-- crm/crm_partner_assign
-- crm/crm_project_create
-- helpdesk/helpdesk_mgmt_project
-- knowledge/document_page_product
-- partner-contact/partner_firstname
-- product-attribute/product_sticker
-- server-auth/auth_oauth_multi_token
-- server-auth/vault_share
-- timesheet/hr_timesheet_time_control
-
-### todo → claimed-by-others (23)
-- account-analytic/product_analytic
-- account-invoicing/sale_credit_note_reversal
-- bank-statement-import/account_statement_import_online_gocardless
-- bank-statement-import/account_statement_import_online_ponto
-- partner-contact/partner_accreditation
-- partner-contact/partner_address_format_domestic
-- partner-contact/partner_category_type
-- product-attribute/product_pricelist_direct_print_xlsx
-- product-attribute/product_pricelist_fixed_currency_rate
-- product-attribute/uom_qty_unique
-- project/sale_project_reimbursement_cost
-- purchase-workflow/purchase_reception_status_line
-- reporting-engine/sql_export
-- sale-workflow/sale_automatic_workflow_payment_mode
-- sale-workflow/sale_order_amount_to_invoice
-- sale-workflow/sale_order_line_delivery_state
-- sale-workflow/sale_order_line_route_visible
-- sale-workflow/sale_order_line_smartbutton
-- sale-workflow/sale_packaging_default
-- sale-workflow/sale_partner_shipping_default_partner_invoice
-- sale-workflow/sale_product_multiple_qty
-- server-ux/base_user_locale
+### removed from report (1)
 - web/web_widget_mpld3_chart
+
+### todo → claimed-by-others (1)
+- manufacture/mrp_bom_component_mass_change
 
 ## Per repo
 
@@ -109,7 +48,7 @@ Generated 2026-12-18 13:05 UTC · 47 repos · 2166 modules tracked
 | [hr](hr.csv) | 13 | 0 | 6 | 10 | 0 | 1 | 9 |
 | [knowledge](knowledge.csv) | 4 | 0 | 5 | 0 | 1 | 0 | 0 |
 | [management-system](management-system.csv) | 21 | 0 | 14 | 2 | 0 | 0 | 1 |
-| [manufacture](manufacture.csv) | 42 | 0 | 6 | 11 | 1 | 0 | 14 |
+| [manufacture](manufacture.csv) | 41 | 0 | 7 | 11 | 1 | 0 | 14 |
 | [mis-builder](mis-builder.csv) | 0 | 0 | 0 | 0 | 0 | 2 | 1 |
 | [multi-company](multi-company.csv) | 16 | 0 | 6 | 0 | 1 | 0 | 2 |
 | [partner-contact](partner-contact.csv) | 40 | 2 | 8 | 2 | 1 | 10 | 43 |
@@ -132,12 +71,8 @@ Generated 2026-12-18 13:05 UTC · 47 repos · 2166 modules tracked
 | [stock-logistics-workflow](stock-logistics-workflow.csv) | 73 | 2 | 6 | 37 | 0 | 7 | 24 |
 | [timesheet](timesheet.csv) | 17 | 0 | 3 | 3 | 0 | 1 | 8 |
 | [vertical-hotel](vertical-hotel.csv) | 0 | 0 | 5 | 0 | 0 | 0 | 1 |
-| [web](web.csv) | 22 | 1 | 6 | 1 | 5 | 1 | 22 |
+| [web](web.csv) | 22 | 1 | 5 | 1 | 5 | 1 | 22 |
 | [website](website.csv) | 23 | 1 | 2 | 2 | 1 | 0 | 5 |
 
 ## Notes from this run
 
-- 2026-12-18: the Friday Actions sync had not run by 07:00, so the scheduled task triggered it (completed, success after ~1 h); scan data is from today.
-- Blocked: this run had no GitHub access to the BADEP forks or OCA repos (sessions started by a schedule cannot attach repositories). Nothing was migrated, reviewed, repaired or merged.
-- 22 modules still lack a relevancy verdict and 25 are queued for migration across 17 repos; none recorded, because manifests could not be read.
-- Needed: attach every repo in repos.csv (BADEP forks, push) to the scheduled task, then recreate it from a claude.ai chat.

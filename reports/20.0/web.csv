@@ -45,7 +45,6 @@ web,web_widget_char_size,18.0,no,relevant,Client-side char length limit option n
 web,web_widget_domain_editor_dialog,19.0,no,,,dhirennarola,https://github.com/OCA/web/pull/3852,13,1136,,web,ok,,20.0-mig-web_widget_domain_editor_dialog,,,,,yes,ready-for-upstream-pr,2026-12-18,
 web,web_widget_dropdown_dynamic,19.0,no,,,MiquelRForgeFlow,https://github.com/OCA/web/pull/3836,18,13196,,web,ok,,20.0-mig-web_widget_dropdown_dynamic,,,,,yes,ready-for-upstream-pr,2026-12-18,
 web,web_widget_image_download,18.0,no,relevant,Download button on image widget not provided by core,Quan-nhm,https://github.com/OCA/web/pull/3815,28,1095,,web,ok,,,,,,,yes,claimed-by-others,2026-12-18,
-web,web_widget_mpld3_chart,19.0,no,relevant,mpld3 chart widget has no core equivalent,LoisRForgeFlow,https://github.com/OCA/web/pull/3867,4,944,,web,ok,,,,,,,yes,claimed-by-others,2026-12-18,
 web,web_widget_o2m_attachment_image_gallery,18.0,no,relevant,Attachment image gallery widget is not native,,,,523,,web,ok,,,,,,,yes,todo,2026-12-18,
 web,web_widget_one2many_tree_line_duplicate,19.0,no,,,mcastillol14,https://github.com/OCA/web/pull/3757,53,3847,,web,ok,,20.0-mig-web_widget_one2many_tree_line_duplicate,,,,,yes,ready-for-upstream-pr,2026-12-18,
 web,web_widget_open_tab,18.0,no,relevant,Explicit open-in-new-tab button in list rows is not native,,,,5878,,web,ok,,20.0-mig-web_widget_open_tab,https://github.com/BADEP/web/pull/39,fail,py:0 xml:1 i18n:0 tests:0 docs:0 other:0,formatting; wiki task optional: BaseCommon test could take _test_user_groups = None,yes,pr-to-fork,2026-12-18,
