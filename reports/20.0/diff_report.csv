@@ -13,12 +13,12 @@ account-analytic,sale_analytic_tag,0,0,0,2,-2,-3,review,True
 account-analytic,stock_analytic,-18,8,-384,3,0,0,review,True
 account-analytic,stock_picking_analytic,-1,0,-114,0,-12,-3,review,True
 account-financial-reporting,account_ebitda_report,0,0,-268,0,0,0,formatting,False
-account-financial-reporting,account_financial_report,-171,-52,-3998,25,-8,1,review,True
+account-financial-reporting,account_financial_report,-326,-889,-14014,-47,-20,-2339,review,True
 account-financial-reporting,mis_builder_cash_flow,2,-43,-511,0,-19,2,review,True
 account-financial-reporting,partner_statement,-2,-10,-792,2,-50,-3,review,True
 account-financial-tools,account_account_tag_code,0,0,0,0,0,-3,review,True
 account-financial-tools,account_asset_force_account,-3,0,0,0,0,0,review,True
-account-financial-tools,account_asset_management,-141,-168,-12528,-21,-4,-7,review,True
+account-financial-tools,account_asset_management,-141,-168,-8958,-21,-4,-7,review,True
 account-financial-tools,account_fiscal_position_allowed_journal,0,0,0,0,0,0,formatting,False
 account-financial-tools,account_fiscal_position_vat_check,0,4,-1,0,-2,-3,review,True
 account-financial-tools,account_fiscal_year,0,-9,0,0,-8,-2,review,True
@@ -64,21 +64,21 @@ account-invoicing,sale_order_type_whole_delivered_invoiceability,0,0,0,0,-11,-3,
 account-invoicing,sale_order_whole_delivered_invoiceability,-3,0,0,2,-11,-3,review,True
 account-invoicing,stock_picking_invoicing,-34,-13,0,-3,0,0,review,True
 account-invoicing,stock_picking_return_refund_option,0,0,0,-17,-2,-3,review,True
-account-reconcile,account_mass_reconcile,0,0,-106,0,0,0,formatting,False
+account-reconcile,account_mass_reconcile,0,0,-109,0,0,0,formatting,False
 account-reconcile,account_reconcile_model_oca,-20,0,-53,-13,0,0,review,True
 bank-payment,account_payment_mode,-5,-42,0,-7,-6,0,review,True
 commission,account_commission_oca,-2,-29,-586,0,-11,-2,review,True
 commission,commission_oca,-18,-118,-965,0,-6,-2,review,True
 commission,hr_commission_oca,0,0,-82,0,-6,-3,review,True
 connector,component_event,-2,0,0,-1,0,0,review,True
-contract,contract,-75,-110,36629,-83,-15,-16,review,True
+contract,contract,-103,-138,35952,-190,-15,-17,review,True
 contract,contract_analytic_tag,0,0,0,2,-3,-3,review,True
 contract,contract_delivery_zone,2,2,0,0,-15,-3,review,True
 contract,contract_invoice_auto_validate,-2,0,-156,2,0,0,review,True
 contract,contract_payment_mode,0,0,0,0,-8,-3,review,True
 contract,contract_update_last_date_invoiced,4,-10,0,2,-3,-1,review,True
 contract,contract_variable_qty_prorated,0,0,0,2,0,0,formatting,False
-contract,contract_variable_quantity,0,0,-1,2,-13,-3,review,True
+contract,contract_variable_quantity,-1,-15,40,2,-13,-3,review,True
 contract,subscription_oca,0,11,-41,5,-46,-1,review,True
 crm,crm_claim,-4,-9,0,2,-12,-2,review,True
 crm,crm_claim_code,0,0,0,0,-5,-3,review,True
@@ -105,7 +105,7 @@ delivery-carrier,partner_delivery_info,0,1,0,0,0,0,review,True
 delivery-carrier,partner_delivery_zone,0,0,0,2,0,-3,review,True
 delivery-carrier,partner_delivery_zone_calendar,0,2,0,2,-20,-3,review,True
 dms,dms_attachment_link,0,0,0,2,-10,7,review,True
-e-commerce,product_template_multi_link,7,-23,787,6,4,-1,review,True
+e-commerce,product_template_multi_link,7,-23,785,6,4,-1,review,True
 e-commerce,product_template_multi_link_date_span,2,0,0,0,-10,-3,review,True
 e-commerce,product_variant_multi_link,4,0,-15,2,-9,-3,review,True
 e-commerce,website_sale_acquirer_confirm_order,0,0,0,-1,-5,5,review,True
@@ -170,7 +170,7 @@ manufacture,mrp_bom_component_menu,0,0,0,0,-3,-3,review,True
 manufacture,mrp_bom_image,0,2,0,0,-4,-3,review,True
 manufacture,mrp_bom_note,0,0,0,0,0,-3,review,True
 manufacture,mrp_bom_tracking,-13,0,0,0,0,-3,review,True
-manufacture,mrp_lot_number_propagation,-5,0,0,-3,0,0,review,True
+manufacture,mrp_lot_number_propagation,-17,0,0,-31,0,0,review,True
 manufacture,mrp_production_back_to_draft,1,1,0,1,-1,-3,review,True
 manufacture,mrp_production_generator_by_date_interval,-1,0,0,-4,0,-3,review,True
 manufacture,mrp_production_note,0,0,0,0,-12,-3,review,True
@@ -267,7 +267,7 @@ product-attribute,product_pricelist_simulation,0,0,0,0,-35,-3,review,True
 product-attribute,product_pricelist_supplierinfo,-4,6,0,-4,-6,-3,review,True
 product-attribute,product_sale_description,0,2,0,0,-2,-3,review,True
 product-attribute,product_sale_team,0,0,0,0,0,0,formatting,False
-product-attribute,product_secondary_unit,1,1,0,1,-3,-3,review,True
+product-attribute,product_secondary_unit,-4,1,0,1,-3,-3,review,True
 product-attribute,product_sequence,-23,0,-3,-22,-3,-3,review,True
 product-attribute,product_simple_seasonality,-2,4,-106,0,0,-3,review,True
 product-attribute,product_state,0,0,0,0,-22,-3,review,True
@@ -296,7 +296,6 @@ project,project_stage_extra_info,-1,0,0,0,-8,-3,review,True
 project,project_tag_hierarchy,0,0,0,2,-3,-3,review,True
 project,project_tag_multicompany,0,-8,0,0,-9,-1,review,True
 project,project_tag_security,0,0,0,0,-9,-3,review,True
-project,project_task_ancestor,2,0,0,0,0,0,review,True
 project,project_task_code,-5,0,-1,-24,2,-3,review,True
 project,project_task_customer_ref,0,0,0,0,0,0,formatting,False
 project,project_task_default_user,0,0,0,-26,2,0,tests-missing,True
@@ -321,7 +320,6 @@ purchase-workflow,partner_supplierinfo_smartbutton,0,0,0,0,-14,-3,review,True
 purchase-workflow,procurement_purchase_no_grouping,1,2,0,1,-5,-3,review,True
 purchase-workflow,product_main_seller,0,0,0,0,-2,0,formatting,False
 purchase-workflow,product_supplier_code_purchase,7,2,0,9,-3,-3,review,True
-purchase-workflow,purchase_advance_payment,-3,4,0,4,-14,-3,review,True
 purchase-workflow,purchase_allowed_product,1,0,-8,2,0,-3,review,True
 purchase-workflow,purchase_auto_bill_on_receipt,-2,0,-206,-4,0,0,review,True
 purchase-workflow,purchase_default_terms_conditions,3,6,0,3,-5,-3,review,True
@@ -332,13 +330,12 @@ purchase-workflow,purchase_force_invoiced,-9,0,-110,-23,-18,-3,review,True
 purchase-workflow,purchase_invoice_method,-1,2,0,0,2,0,review,True
 purchase-workflow,purchase_landed_cost,8,-41,0,-2,-21,2,review,True
 purchase-workflow,purchase_last_price_info,0,0,0,-1,5,-3,review,True
-purchase-workflow,purchase_line_reassign,0,1,0,-2,-7,-3,review,True
 purchase-workflow,purchase_no_rfq,0,6,0,0,-3,0,review,True
 purchase-workflow,purchase_order_approved,1,2,0,0,-4,-3,review,True
 purchase-workflow,purchase_order_archive,-2,0,0,0,-17,-3,review,True
 purchase-workflow,purchase_order_general_discount,0,5,0,0,-9,-3,review,True
 purchase-workflow,purchase_order_line_deep_sort,0,0,0,0,-6,-3,review,True
-purchase-workflow,purchase_order_line_description,5,0,0,-1,-2,-17,review,True
+purchase-workflow,purchase_order_line_description,-3,0,0,-10,-2,-17,review,True
 purchase-workflow,purchase_order_line_stock_available,0,0,0,-2,-3,-3,review,True
 purchase-workflow,purchase_order_owner,11,0,0,-1,-7,-3,review,True
 purchase-workflow,purchase_order_secondary_unit,-5,0,0,7,-12,-3,review,True
@@ -356,7 +353,6 @@ purchase-workflow,purchase_stock_packaging,2,0,0,4,-5,-3,review,True
 purchase-workflow,purchase_stock_price_unit_sync,0,0,0,2,3,-3,review,True
 purchase-workflow,purchase_tag,0,1,0,2,0,-3,review,True
 purchase-workflow,purchase_triple_discount,22,6,0,4,0,-3,review,True
-purchase-workflow,purchase_uom_discrete,0,0,0,0,0,0,formatting,False
 purchase-workflow,purchase_v12_control_menu,0,0,0,0,-1,-3,review,True
 purchase-workflow,sale_purchase_force_vendor,-4,0,0,-68,-44,0,review,True
 purchase-workflow,supplier_calendar,-1,0,0,4,0,-3,review,True
@@ -418,7 +414,6 @@ sale-workflow,sale_order_invoice_amount,0,0,0,2,10,0,formatting,True
 sale-workflow,sale_order_line_date,0,0,0,0,-3,0,formatting,False
 sale-workflow,sale_order_line_description,-1,0,0,16,0,-26,review,True
 sale-workflow,sale_order_line_input,0,0,0,2,-1,-3,review,True
-sale-workflow,sale_order_line_no_print,0,0,0,4,0,-3,review,True
 sale-workflow,sale_order_line_note,0,0,0,0,-20,-3,review,True
 sale-workflow,sale_order_line_price_history,-6,0,-203,-93,-4,-8,review,True
 sale-workflow,sale_order_line_price_source,0,0,0,0,0,0,formatting,False
@@ -449,7 +444,7 @@ sale-workflow,sale_purchase_stock_auto_confirm,0,0,0,3,0,0,formatting,False
 sale-workflow,sale_require_po_doc,0,-3,-20,2,-8,-3,review,True
 sale-workflow,sale_shipping_info_helper,0,0,0,2,-23,-3,review,True
 sale-workflow,sale_stock_delivery_address,-1,2,0,0,-2,-3,review,True
-sale-workflow,sale_stock_delivery_state,0,0,-31,0,-13,0,formatting,False
+sale-workflow,sale_stock_delivery_state,0,0,-35,0,-13,0,formatting,False
 sale-workflow,sale_stock_partner_warehouse,1,0,-89,2,-6,-3,review,True
 sale-workflow,sale_stock_picking_blocking,0,0,-822,0,-3,0,formatting,False
 sale-workflow,sale_stock_picking_note,0,0,-163,2,-13,-3,review,True
@@ -491,7 +486,6 @@ server-tools,module_change_auto_install,-2,0,0,-2,0,0,review,True
 server-tools,odoo_test_xmlrunner,-2,0,0,0,0,0,review,True
 server-tools,onchange_helper,0,0,0,1,-48,-3,review,True
 server-tools,rpc_helper,-1,0,0,12,-13,-3,review,True
-server-tools,sentry,-8,0,0,3,154,-3,review,True
 server-tools,sequence_python,0,0,0,0,-13,-3,review,True
 server-tools,session_db,1,0,0,-1,-3,-3,review,True
 server-tools,test_auditlog,0,0,0,0,0,0,formatting,False
@@ -528,7 +522,6 @@ stock-logistics-warehouse,stock_inventory_discrepancy,2,0,0,2,0,0,review,True
 stock-logistics-warehouse,stock_inventory_justification,-1,-28,0,2,-5,0,review,True
 stock-logistics-warehouse,stock_location_is_sublocation,0,0,0,0,0,0,formatting,False
 stock-logistics-warehouse,stock_move_location,8,1,0,4,-4,0,review,True
-stock-logistics-warehouse,stock_picking_show_linked,-1,0,0,0,-11,-3,review,True
 stock-logistics-warehouse,stock_picking_supplier_ref,1,0,0,2,-22,-3,review,True
 stock-logistics-warehouse,stock_picking_type_user_restriction,0,-39,0,0,0,-2,review,True
 stock-logistics-warehouse,stock_picking_volume,-1,4,0,0,0,0,review,True
@@ -581,7 +574,7 @@ vertical-hotel,hotel,-1275,-1418,-42806,-46,-161,-39,review,True
 web,web_calendar_slot_duration,5,0,0,120,1,1,review,True
 web,web_company_color,10,-15,-267,-40,-29,-3,review,True
 web,web_company_context_highlight,0,0,0,2,-2,-2,review,True
-web,web_copy_confirm,0,0,-38,0,-4,1,review,True
+web,web_copy_confirm,0,0,69,0,-13,-8,review,True
 web,web_date_format_numeric,0,0,0,0,0,0,formatting,False
 web,web_editor_class_selector,2,4,0,41,0,-13,review,True
 web,web_favicon,-8,-3,0,-40,-7,-63,review,True
