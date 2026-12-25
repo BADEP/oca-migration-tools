@@ -13,7 +13,7 @@ account-analytic,sale_analytic_tag,0,0,0,2,-2,-3,review,True
 account-analytic,stock_analytic,-18,8,-384,3,0,0,review,True
 account-analytic,stock_picking_analytic,-1,0,-114,0,-12,-3,review,True
 account-financial-reporting,account_ebitda_report,0,0,-268,0,0,0,formatting,False
-account-financial-reporting,account_financial_report,-326,-889,-14014,-47,-20,-2339,review,True
+account-financial-reporting,account_financial_report,-326,-889,-14004,-47,-20,-2339,review,True
 account-financial-reporting,mis_builder_cash_flow,2,-43,-511,0,-19,2,review,True
 account-financial-reporting,partner_statement,-2,-10,-792,2,-50,-3,review,True
 account-financial-tools,account_account_tag_code,0,0,0,0,0,-3,review,True

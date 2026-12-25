@@ -1,6 +1,6 @@
 # OCA → 20.0 migration status
 
-Generated 2026-12-25 13:13 UTC · 47 repos · 2153 modules tracked
+Generated 2026-12-25 17:30 UTC · 47 repos · 2153 modules tracked
 
 ## Totals
 
@@ -16,9 +16,7 @@ Generated 2026-12-25 13:13 UTC · 47 repos · 2153 modules tracked
 
 ## Changes since last run
 
-### todo → skipped-relevancy (1)
-- e-commerce/website_sale_product_pricelist_item_uom
-
+_none_
 ## Per repo
 
 | repo | todo | skipped-relevancy | claimed-by-others | blocked-by-deps | pr-to-fork | merged-in-fork | ready-for-upstream-pr |
@@ -73,8 +71,3 @@ Generated 2026-12-25 13:13 UTC · 47 repos · 2153 modules tracked
 
 ## Notes from this run
 
-
-- 2026-12-25: scan was 7 days old (no scheduled sync ran today); triggered the sync workflow, it finished green.
-- Nothing migrated: this session has push access only to BADEP/oca-migration-tools and BADEP/addons, not to the forks (partner-contact, hr, helpdesk… all 403). Same cause as 2026-12-18. 25 modules wait in `select_candidates.py migrate`.
-- Relevancy: 22 modules judged by an Opus subagent: 21 `relevant`, 1 `native-in-target` (website_sale_product_pricelist_item_uom, backport of Odoo 19.3 core).
-- Needs a human: the scheduled task must be recreated from a chat that attaches every BADEP fork with push access.
