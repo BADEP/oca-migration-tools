@@ -7,7 +7,7 @@ hr,hr_collective_agreement_partner,18.0,no,relevant,glue linking collective agre
 hr,hr_contract_bonus,17.0,no,relevant,bonus management on contracts is not in community core,,,,154,,hr_contract,blocked,hr_contract:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
 hr,hr_contract_document,18.0,no,relevant,dedicated contract documents extend core contract or version records,,,,562,,hr_contract,blocked,hr_contract:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
 hr,hr_contract_employee_calendar_planning,18.0,no,relevant,glue keeping contract and planned calendars consistent,,,,1001,,hr_contract hr_employee_calendar_planning,blocked,hr_contract:unknown hr_employee_calendar_planning:missing,,,,,,yes,blocked-by-deps,2026-12-25,
-hr,hr_contract_rate,18.0,no,,,,,,80,,hr_contract,blocked,hr_contract:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
+hr,hr_contract_rate,18.0,no,relevant,"Contract rate per period; no native evidence, check hr_contract dependency",,,,80,,hr_contract,blocked,hr_contract:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
 hr,hr_contract_reference,19.0,no,relevant,sequence-based contract references are not in core,BhaveshHeliconia,https://github.com/OCA/hr/pull/1656,50,1162,,hr,ok,,,,,,,yes,claimed-by-others,2026-12-25,
 hr,hr_contract_renew,18.0,no,relevant,contract renewal by copy extends native contracts,,,,538,,hr_contract,blocked,hr_contract:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
 hr,hr_course,19.0,no,,,BhaveshHeliconia,https://github.com/OCA/hr/pull/1651,51,3125,,hr mail,ok,,20.0-mig-hr_course,,,,,yes,ready-for-upstream-pr,2026-12-25,

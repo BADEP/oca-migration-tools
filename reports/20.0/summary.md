@@ -1,13 +1,13 @@
 # OCA → 20.0 migration status
 
-Generated 2026-12-25 13:12 UTC · 47 repos · 2153 modules tracked
+Generated 2026-12-25 13:13 UTC · 47 repos · 2153 modules tracked
 
 ## Totals
 
 | status | modules |
 |---|---:|
-| todo | 960 |
-| skipped-relevancy | 31 |
+| todo | 959 |
+| skipped-relevancy | 32 |
 | claimed-by-others | 278 |
 | blocked-by-deps | 278 |
 | pr-to-fork | 44 |
@@ -16,92 +16,8 @@ Generated 2026-12-25 13:12 UTC · 47 repos · 2153 modules tracked
 
 ## Changes since last run
 
-### blocked-by-deps → claimed-by-others (3)
-- e-commerce/website_sale_product_assortment
-- e-commerce/website_sale_product_brand
-- sale-workflow/sale_partner_primeship
-
-### blocked-by-deps → todo (21)
-- contract/contract_sale_mandate
-- contract/contract_sale_transmit_method
-- contract/product_contract_recurrence_in_price
-- contract/product_contract_section
-- contract/product_contract_variable_quantity
-- delivery-carrier/delivery_purchase_multi_destination
-- edi/despatch_advice_import
-- edi/purchase_order_import
-- edi/purchase_order_ubl
-- edi/sale_order_import
-- geospatial/web_view_google_map
-- manufacture/mrp_workcenter_scrap_reason
-- pos/pos_customer_age_warning
-- pos/pos_partner_firstname_required
-- pos/pos_partner_second_lastname
-- product-attribute/product_pricelist_assortment
-- product-attribute/product_supplierinfo_import_margin
-- sale-workflow/sale_order_product_assortment
-- stock-logistics-warehouse/stock_lot_catalog_condition
-- stock-logistics-warehouse/stock_picking_product_assortment
-- stock-logistics-workflow/stock_move_position
-
-### new candidates (3)
-- hr/hr_contract_rate
-- project/project_sale_link
-- social/mail_message_import_whatsapp
-
-### removed from report (15)
-- account-financial-tools/account_move_line_purchase_info
-- account-invoicing/sale_credit_note_reversal
-- bank-statement-import/account_statement_import_ofx
-- bank-statement-import/account_statement_import_online_ponto
-- bank-statement-import/account_statement_import_sheet_file
-- manufacture/account_move_line_mrp_info
-- multi-company/mass_mailing_multi_company
-- project/project_task_ancestor
-- purchase-workflow/purchase_advance_payment
-- purchase-workflow/purchase_line_reassign
-- purchase-workflow/purchase_open_qty
-- purchase-workflow/purchase_uom_discrete
-- sale-workflow/sale_order_line_no_print
-- server-tools/sentry
-- stock-logistics-warehouse/stock_picking_show_linked
-
-### todo → claimed-by-others (35)
-- bank-payment/account_payment_order_return
-- contract/contract_mandate
-- contract/contract_sale_invoicing
-- contract/product_contract
-- crm/crm_date_deadline_required
-- delivery-carrier/delivery_carrier_option
-- delivery-carrier/delivery_multi_destination
-- delivery-carrier/delivery_purchase
-- geospatial/base_google_map
-- management-system/document_page_environment_manual
-- management-system/document_page_environmental_aspect
-- management-system/mgmtsystem_environment
-- manufacture/mrp_finished_backorder_product
-- manufacture/mrp_production_push_mto_qty
-- multi-company/product_category_company
-- multi-company/web_switch_company_favorite
-- pos/pos_partner_firstname
-- product-attribute/product_assortment
-- project/project_stakeholder
-- project/project_task_parent_completion_blocking
-- purchase-workflow/purchase_order_etd_eta
-- purchase-workflow/purchase_order_line_import_sheet_file
-- reporting-engine/sql_export_excel
-- sale-workflow/sale_order_line_price_lock_by_pricelist
-- sale-workflow/sale_quotation_number
-- server-tools/base_force_record_noupdate
-- server-tools/base_model_restrict_update
-- server-ux/base_line_numbering
-- server-ux/template_content_swapper
-- stock-logistics-warehouse/stock_lot_condition
-- stock-logistics-warehouse/stock_quant_reservation_info_mrp
-- stock-logistics-warehouse/stock_warehouse_quarantine_location
-- stock-logistics-workflow/product_cost_price_avco_sync
-- stock-logistics-workflow/stock_picking_split_over_receipt
-- timesheet/hr_timesheet_manager_approver
+### todo → skipped-relevancy (1)
+- e-commerce/website_sale_product_pricelist_item_uom
 
 ## Per repo
 
@@ -121,7 +37,7 @@ Generated 2026-12-25 13:12 UTC · 47 repos · 2153 modules tracked
 | [crm](crm.csv) | 10 | 0 | 4 | 1 | 0 | 2 | 11 |
 | [delivery-carrier](delivery-carrier.csv) | 34 | 1 | 7 | 15 | 0 | 3 | 8 |
 | [dms](dms.csv) | 2 | 0 | 0 | 1 | 0 | 0 | 1 |
-| [e-commerce](e-commerce.csv) | 14 | 3 | 3 | 11 | 0 | 10 | 31 |
+| [e-commerce](e-commerce.csv) | 13 | 4 | 3 | 11 | 0 | 10 | 31 |
 | [edi](edi.csv) | 15 | 1 | 3 | 15 | 1 | 2 | 2 |
 | [field-service](field-service.csv) | 16 | 1 | 32 | 4 | 0 | 0 | 1 |
 | [geospatial](geospatial.csv) | 3 | 0 | 4 | 5 | 0 | 0 | 1 |
@@ -157,3 +73,8 @@ Generated 2026-12-25 13:12 UTC · 47 repos · 2153 modules tracked
 
 ## Notes from this run
 
+
+- 2026-12-25: scan was 7 days old (no scheduled sync ran today); triggered the sync workflow, it finished green.
+- Nothing migrated: this session has push access only to BADEP/oca-migration-tools and BADEP/addons, not to the forks (partner-contact, hr, helpdesk… all 403). Same cause as 2026-12-18. 25 modules wait in `select_candidates.py migrate`.
+- Relevancy: 22 modules judged by an Opus subagent: 21 `relevant`, 1 `native-in-target` (website_sale_product_pricelist_item_uom, backport of Odoo 19.3 core).
+- Needs a human: the scheduled task must be recreated from a chat that attaches every BADEP fork with push access.

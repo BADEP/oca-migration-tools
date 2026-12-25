@@ -119,7 +119,7 @@ stock-logistics-workflow,stock_picking_show_backorder,18.0,no,relevant,displays 
 stock-logistics-workflow,stock_picking_show_lot,18.0,no,relevant,button showing lots created by a picking,,,,251,,stock,ok,,,,,,,yes,todo,2026-12-25,
 stock-logistics-workflow,stock_picking_show_return,18.0,no,native-in-target,core picking already has a Returns smart button listing return pickings,,,,1065,,stock,ok,,,,,,,yes,skipped-relevancy,2026-12-25,
 stock-logistics-workflow,stock_picking_split_over_receipt,19.0,no,,,dhirennarola,https://github.com/OCA/stock-logistics-workflow/pull/2635,1,158,,stock,ok,,,,,,,yes,claimed-by-others,2026-12-25,
-stock-logistics-workflow,stock_picking_start,18.0,no,,,,,,450,,stock,ok,,,,,,,yes,todo,2026-12-25,
+stock-logistics-workflow,stock_picking_start,18.0,no,relevant,Start button on pickings; no native evidence,,,,450,,stock,ok,,,,,,,yes,todo,2026-12-25,
 stock-logistics-workflow,stock_picking_supplier_ref,17.0,no,relevant,adds searchable supplier reference on receipts,,,,691,,stock,ok,,,,,,,yes,todo,2026-12-25,
 stock-logistics-workflow,stock_picking_tier_validation,18.0,no,relevant,tier validation integration for transfers,,,,2335,,stock base_tier_validation,blocked,base_tier_validation:missing,,,,,,yes,blocked-by-deps,2026-12-25,
 stock-logistics-workflow,stock_picking_to_batch_group_fields,18.0,no,relevant,groups pickings into batches by arbitrary fields,,,,244,,stock_picking_batch,blocked,stock_picking_batch:unknown,,,,,,yes,blocked-by-deps,2026-12-25,
